@@ -114,11 +114,12 @@ const DATA = {
     projects: [
         { name: 'css-showcase',         desc: 'What\'s possible with modern CSS',                               url: '/css-showcase' },
         { name: 'ghosting',             desc: 'Squash ghosting training app',                     url: '/ghosting' },
-        { name: 'word-map',             desc: 'See how any word translates across Europe',         url: '/word-map' },
+        { name: 'gifstori',             desc: 'Create and share stories with GIFs',               url: '/gifstori' },
         { name: 'photo-viewer',         desc: 'A clean, minimal photo gallery',                   url: '/photos' },
         { name: 'safe-plants-for-cats', desc: 'Browse houseplants safe for your cats',            url: '/safe-plants-for-cats' },
-        { name: 'gifstori',             desc: 'Create and share stories with GIFs',               url: '/gifstori' },
         { name: 'squash-list',          desc: 'List of squash-related resources',                 url: '//squashlist.github.io', external: true },
+        { name: 'tripmapr',             desc: 'Map and save the countries you\'ve visited',        url: '/tripmapr' },
+        { name: 'word-map',             desc: 'See how any word translates across Europe',         url: '/word-map' },
     ],
     links: [
         { label: 'LinkedIn',   value: 'linkedin.com/in/martinmstewart', url: '//www.linkedin.com/in/martinmstewart/' },
